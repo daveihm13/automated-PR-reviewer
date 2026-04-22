@@ -1,0 +1,18 @@
+{
+  "action": "opened",
+  "pull_request": {
+    "number": 42,
+    "title": "Add new feature",
+    "body": "This PR adds a new feature",
+    "user": {
+      "login": "octocat"
+    },
+    "head": {
+      "sha": "abc123"
+    }
+  },
+  "repository": {
+    "name": "automated-PR-reviewer",
+    "full_name": "octocat/automated-PR-reviewer"
+  }
+}
